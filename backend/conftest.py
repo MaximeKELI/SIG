@@ -132,3 +132,6 @@ def sample_zone(db):
         zone_type='canton',
         geometry=MultiPolygon(poly),
     )
+
+
+
