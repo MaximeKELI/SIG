@@ -7,3 +7,5 @@ from .models import NasaLayerCatalog
 class NasaLayerCatalogAdmin(admin.ModelAdmin):
     list_display = ('product', 'layer_name', 'acquisition_date', 'is_active')
     list_filter = ('product', 'is_active')
+
+
